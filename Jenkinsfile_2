@@ -1,5 +1,5 @@
 node('master') {
-    stage('Download') 
+    stage('Download.') 
 		{
             git branch: 'main', url: 'https://github.com/PAG2k/CICDdemo.git'
 		}
